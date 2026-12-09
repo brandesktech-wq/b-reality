@@ -3,6 +3,7 @@ import { Link, useNavigate, useLocation } from 'react-router-dom';
 import { User, Store, Menu, X } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
 import { useAuth } from '../context/AuthContext';
+import { assetUrl } from '../utils/assetUrl';
 
 const NAV_LINKS = [
   { label: 'Home', to: '/' },
@@ -78,7 +79,7 @@ export const Header: React.FC = () => {
             aria-label="B Reality Home"
           >
             <img
-              src="/assets/b-reality-logo.png"
+              src={assetUrl('/assets/b-reality-logo.png')}
               alt="B Reality"
               className="h-9 sm:h-10 w-auto object-contain select-none"
             />

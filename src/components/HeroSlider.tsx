@@ -13,6 +13,7 @@ import { CITIES } from '../data/cities';
 import { useProperty } from '../context/PropertyContext';
 import heroCityImg from '../assets/images/hero_telugu_city_1795699967841.jpg';
 import heroVillaImg from '../assets/images/hero_telugu_villa_1795699968881.jpg';
+import { assetUrl } from '../utils/assetUrl';
 
 const HERO_SLIDES = [
   {
@@ -27,7 +28,7 @@ const HERO_SLIDES = [
   },
   {
     id: 3,
-    image: '/assets/download-app-banner.webp',
+    image: assetUrl('/assets/download-app-banner.webp'),
     alt: 'Contemporary modern independent residence with landscaped garden'
   }
 ];

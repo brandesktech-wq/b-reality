@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react';
 import { Breadcrumb } from '../components/Breadcrumb';
 import heroVillaImg from '../assets/images/hero_telugu_villa_1795699968881.jpg';
 import heroCityImg from '../assets/images/hero_telugu_city_1795699967841.jpg';
+import { assetUrl } from '../utils/assetUrl';
 
 const BLOG_POSTS = [
   {
@@ -34,7 +35,7 @@ const BLOG_POSTS = [
     readTime: '4 min read',
     excerpt:
       'Compare rental yields, maintenance costs, and long-term capital growth across Gachibowli, Kokapet, Kondapur, and Tellapur.',
-    image: '/assets/download-app-banner.webp'
+    image: assetUrl('/assets/download-app-banner.webp')
   }
 ];
 

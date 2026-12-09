@@ -1,4 +1,5 @@
 import React from 'react';
+import { assetUrl } from '../utils/assetUrl';
 
 export const DownloadAppBanner: React.FC = () => {
   return (
@@ -7,7 +8,7 @@ export const DownloadAppBanner: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="relative w-full rounded-2xl overflow-hidden border border-[#E5EBE6] shadow-md bg-[#ECF8F0]">
           <img
-            src="/assets/download-app-banner.png"
+            src={assetUrl('/assets/download-app-banner.png')}
             alt="Download B Reality Mobile App"
             loading="lazy"
             className="w-full h-auto block select-none"

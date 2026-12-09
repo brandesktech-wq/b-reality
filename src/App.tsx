@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom';
+import { HashRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import { AuthProvider, useAuth } from './context/AuthContext';
 import { PropertyProvider } from './context/PropertyContext';
 import { Header } from './components/Header';
@@ -60,7 +60,7 @@ function LegacyDashboardRedirect() {
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <AuthProvider>
         <PropertyProvider>
           <div className="min-h-screen flex flex-col bg-white text-[#202B24] font-['Plus_Jakarta_Sans',sans-serif] overflow-x-clip">
@@ -115,6 +115,6 @@ export default function App() {
           </div>
         </PropertyProvider>
       </AuthProvider>
-    </BrowserRouter>
+    </HashRouter>
   );
 }

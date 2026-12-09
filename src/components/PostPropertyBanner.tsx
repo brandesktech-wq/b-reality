@@ -1,16 +1,17 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
+import { assetUrl } from '../utils/assetUrl';
 
 // Exactly 2 replaceable promotional banner PNG images — compact centered layout, zero internal whitespace
 const BANNER_SLIDES = [
   {
     id: 1,
-    image: '/assets/post-property-banner-1.png',
+    image: assetUrl('/assets/post-property-banner-1.png'),
     alt: 'Post your property on B Reality - Promotional Banner 1'
   },
   {
     id: 2,
-    image: '/assets/post-property-banner-2.png',
+    image: assetUrl('/assets/post-property-banner-2.png'),
     alt: 'List plots, villas and homes on B Reality - Promotional Banner 2'
   }
 ];

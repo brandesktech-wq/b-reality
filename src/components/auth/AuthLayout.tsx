@@ -4,6 +4,7 @@ import { CheckCircle2, ShieldCheck, Store, User } from 'lucide-react';
 import { AuthRole } from '../../types';
 import userAuthImage from '../../assets/images/hero_telugu_villa_1795699968881.jpg';
 import sellerAuthImage from '../../assets/images/hero_telugu_city_1795699967841.jpg';
+import { assetUrl } from '../../utils/assetUrl';
 
 interface AuthLayoutProps {
   role: AuthRole;
@@ -76,7 +77,7 @@ export const AuthLayout: React.FC<AuthLayoutProps> = ({ role, title, subtitle, c
             <div className="relative z-10 space-y-6">
               <Link to="/" className="inline-flex items-center">
                 <img
-                  src="/assets/b-reality-logo.png"
+                  src={assetUrl('/assets/b-reality-logo.png')}
                   alt="B Reality"
                   className="h-9 w-auto object-contain select-none"
                 />

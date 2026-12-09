@@ -12,6 +12,7 @@ import {
   MessageCircle
 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
+import { assetUrl } from '../utils/assetUrl';
 
 // Configurable store URLs — replace with live store links once published
 export const APP_DOWNLOAD_LINKS = {
@@ -53,7 +54,7 @@ export const Footer: React.FC = () => {
           <div className="space-y-4">
             <Link to="/" className="inline-flex items-center">
               <img
-                src="/assets/b-reality-logo.png"
+                src={assetUrl('/assets/b-reality-logo.png')}
                 alt="B Reality"
                 loading="lazy"
                 className="h-10 w-auto object-contain select-none"

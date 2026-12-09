@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { useParams, Link } from 'react-router-dom';
+import { useParams, Link, useLocation } from 'react-router-dom';
 import {
   MapPin,
   Heart,
@@ -98,6 +98,7 @@ function buildGoogleMapsEmbedUrl(property: Property): string {
 
 export const PropertyDetails: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
+  const location = useLocation();
   const { properties, submitEnquiry, toggleSaveProperty, isPropertySaved, recordView } = useProperty();
   const { currentUser, sellerSession } = useAuth();
 
@@ -138,7 +139,7 @@ export const PropertyDetails: React.FC = () => {
     if (property) {
       recordView(property.id);
       setIsPlayingVideo(false);
-      if (window.location.hash !== '#reviews') {
+      if (location.hash !== '#reviews') {
         window.scrollTo({ top: 0, behavior: 'smooth' });
       }
     }

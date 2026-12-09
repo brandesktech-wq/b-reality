@@ -1,0 +1,6 @@
+{
+  "name": "Freelansso - Multi-Vendor Real Estate Portal",
+  "description": "Discover, buy, and rent verified residential plots, luxury apartments, and villas across India on Freelansso.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
